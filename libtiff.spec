@@ -22,10 +22,10 @@
 Summary:	A library of functions for manipulating TIFF format image files
 Name:		libtiff
 Version:	4.7.2
-Release:	%{?beta:0.%{beta}.}1
+Release:	%{?beta:0.%{beta}.}2
 License:	BSD-like
 Group:		System/Libraries
-Url:		https://libtiff.maptools.org/
+Url:		http://www.simplesystems.org/libtiff/
 Source0:	http://download.osgeo.org/libtiff/tiff-%{version}%{?beta:%{beta}}.tar.gz
 #Patch1:		tiff-3.9.1-no_contrib.diff
 BuildRequires:	autoconf
